@@ -61,9 +61,9 @@ class Config:
 if __name__ != "__main__":
     try:
         Config.validate()
-        print("✓ Configuration loaded successfully")
+        print("[OK] Configuration loaded successfully")
     except ValueError as e:
-        print(f"✗ Configuration error: {e}")
+        print(f"[ERROR] Configuration error: {e}")
         print("\nPlease create a .env file with the following variables:")
         print("  ANTHROPIC_API_KEY=your_api_key_here")
         print("  GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account-key.json (optional)")
